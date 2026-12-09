@@ -101,23 +101,6 @@ const aqsa = {
 
 ---
 
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/Bacteria007">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-
-<a href="https://aqsahamayun.netlify.app/">
-<img src="https://skillicons.dev/icons?i=webflow"/>
-</a>
-
-</p>
-
----
-
 <p align="center">
 
 <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
